@@ -1,0 +1,196 @@
+// Mock data for Phase 2 UI development (will be replaced by API in later phases)
+
+export const categories = [
+  { id: 1, name: 'Electronics', icon: 'devices', description: 'Up to 45% off' },
+  { id: 2, name: 'Mobiles', icon: 'smartphone', description: '5G & Accessories' },
+  { id: 3, name: 'Fashion', icon: 'checkroom', description: 'New Season' },
+  { id: 4, name: 'Home & Kitchen', icon: 'kitchen', description: 'Appliances & Decor' },
+  { id: 5, name: 'Beauty', icon: 'spa', description: 'Top Brands' },
+  { id: 6, name: 'Sports', icon: 'sports_soccer', description: 'Gear & Fitness' },
+  { id: 7, name: 'Books', icon: 'menu_book', description: 'Bestsellers' },
+  { id: 8, name: 'Toys', icon: 'toys', description: 'Kids Favourites' },
+];
+
+export const products = [
+  {
+    id: 1,
+    name: 'boAt Nirvana 751 ANC Wireless Over-Ear Headphones',
+    price: 3999,
+    originalPrice: 5499,
+    discountPercent: 27,
+    rating: 4.4,
+    reviewCount: 2840,
+    stock: 45,
+    categoryId: 1,
+    image: 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=400&fit=crop',
+    description: 'Active Noise Cancellation, 65 Hours Playback, ASAP Charge, Dual EQ Modes.',
+    brand: 'boAt',
+  },
+  {
+    id: 2,
+    name: 'OnePlus Nord 4 5G (Obsidian Midnight, 256 GB)',
+    price: 29999,
+    originalPrice: 34999,
+    discountPercent: 14,
+    rating: 4.6,
+    reviewCount: 5120,
+    stock: 28,
+    categoryId: 2,
+    image: 'https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400&h=400&fit=crop',
+    description: 'Snapdragon 7+ Gen 3, 5500 mAh battery, 100W SUPERVOOC charging.',
+    brand: 'OnePlus',
+  },
+  {
+    id: 3,
+    name: 'Samsung 253L Frost Free Double Door Refrigerator',
+    price: 24990,
+    originalPrice: 31990,
+    discountPercent: 22,
+    rating: 4.3,
+    reviewCount: 1890,
+    stock: 12,
+    categoryId: 4,
+    image: 'https://images.unsplash.com/photo-1571175443880-49e1d25b2bc5?w=400&h=400&fit=crop',
+    description: 'Digital Inverter Technology, Convertible Freezer, 3 Star Energy Rating.',
+    brand: 'Samsung',
+  },
+  {
+    id: 4,
+    name: 'Nike Revolution 7 Running Shoes',
+    price: 3495,
+    originalPrice: 4995,
+    discountPercent: 30,
+    rating: 4.2,
+    reviewCount: 3560,
+    stock: 67,
+    categoryId: 6,
+    image: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=400&fit=crop',
+    description: 'Lightweight mesh upper, soft foam midsole, durable rubber outsole.',
+    brand: 'Nike',
+  },
+  {
+    id: 5,
+    name: 'Apple AirPods Pro (2nd Generation)',
+    price: 19900,
+    originalPrice: 24900,
+    discountPercent: 20,
+    rating: 4.7,
+    reviewCount: 8940,
+    stock: 34,
+    categoryId: 1,
+    image: 'https://images.unsplash.com/photo-1600294037681-c80b4cb5b434?w=400&h=400&fit=crop',
+    description: 'Active Noise Cancellation, Adaptive Audio, MagSafe Charging Case.',
+    brand: 'Apple',
+  },
+  {
+    id: 6,
+    name: 'Levi\'s Men\'s 511 Slim Fit Jeans',
+    price: 2499,
+    originalPrice: 3999,
+    discountPercent: 38,
+    rating: 4.1,
+    reviewCount: 2210,
+    stock: 89,
+    categoryId: 3,
+    image: 'https://images.unsplash.com/photo-1542272604-787c3835535d?w=400&h=400&fit=crop',
+    description: 'Classic slim fit, stretch denim, mid-rise waist.',
+    brand: 'Levi\'s',
+  },
+  {
+    id: 7,
+    name: 'Sony WH-1000XM5 Wireless Noise Cancelling Headphones',
+    price: 26990,
+    originalPrice: 34990,
+    discountPercent: 23,
+    rating: 4.8,
+    reviewCount: 4120,
+    stock: 18,
+    categoryId: 1,
+    image: 'https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?w=400&h=400&fit=crop',
+    description: 'Industry-leading noise cancellation, 30-hour battery, multipoint connection.',
+    brand: 'Sony',
+  },
+  {
+    id: 8,
+    name: 'Instant Pot Duo 7-in-1 Electric Pressure Cooker',
+    price: 8999,
+    originalPrice: 12999,
+    discountPercent: 31,
+    rating: 4.5,
+    reviewCount: 6750,
+    stock: 41,
+    categoryId: 4,
+    image: 'https://images.unsplash.com/photo-1585515320310-259814833e62?w=400&h=400&fit=crop',
+    description: 'Pressure cook, slow cook, rice cooker, steamer, sauté, yogurt maker & warmer.',
+    brand: 'Instant Pot',
+  },
+];
+
+export const cartItems = [
+  { id: 1, productId: 1, quantity: 1, product: products[0] },
+  { id: 2, productId: 4, quantity: 2, product: products[3] },
+];
+
+export const addresses = [
+  {
+    id: 1,
+    fullName: 'Aarav Sharma',
+    phone: '9876543210',
+    addressLine1: 'Flat 402, Horizon Towers',
+    addressLine2: 'Andheri West',
+    city: 'Mumbai',
+    state: 'Maharashtra',
+    pincode: '400053',
+    isDefault: true,
+  },
+  {
+    id: 2,
+    fullName: 'Aarav Sharma',
+    phone: '9876543210',
+    addressLine1: '12, Green Park Colony',
+    addressLine2: 'Near Metro Station',
+    city: 'Pune',
+    state: 'Maharashtra',
+    pincode: '411001',
+    isDefault: false,
+  },
+];
+
+export const orders = [
+  {
+    id: 1001,
+    orderNumber: 'OS-2026-1001',
+    status: 'DELIVERED',
+    totalAmount: 7494,
+    orderedAt: '2026-11-28T14:30:00',
+    items: [
+      { productName: products[0].name, quantity: 1, unitPrice: 3999, image: products[0].image },
+      { productName: products[3].name, quantity: 1, unitPrice: 3495, image: products[3].image },
+    ],
+  },
+  {
+    id: 1002,
+    orderNumber: 'OS-2026-1002',
+    status: 'SHIPPED',
+    totalAmount: 29999,
+    orderedAt: '2026-12-10T09:15:00',
+    items: [
+      { productName: products[1].name, quantity: 1, unitPrice: 29999, image: products[1].image },
+    ],
+  },
+];
+
+export const formatPrice = (amount) => {
+  return new Intl.NumberFormat('en-IN', {
+    style: 'currency',
+    currency: 'INR',
+    maximumFractionDigits: 0,
+  }).format(amount);
+};
+
+export const currentUser = {
+  id: 1,
+  name: 'Aarav Sharma',
+  email: 'aarav.sharma@example.com',
+  phone: '9876543210',
+};
