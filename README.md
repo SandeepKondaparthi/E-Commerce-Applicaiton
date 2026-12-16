@@ -25,28 +25,25 @@ The project is built with **React and Vite** on the frontend and **Java 17, Spri
 
 ## Screenshots
 
-### Customer Experience
+### Home Page
 
-| Home Page |
+![OneStore home page](screenshots/home-page.png)
 
+### Product Listing
 
-![OneStore home page](screenshots/home-page.png) |
+![Product listing page](screenshots/products-page.png)
 
-| Product Listing |
-|---|---|
-| ![Product listing page](screenshots/products-page.png) |
+### Product Details
 
-| Product Details |
-|---|---|
-| ![Product details page](screenshots/product-details.png) |
+![Product details page](screenshots/product-details.png)
 
-| Shopping Cart |
-|---|---|
-| ![Shopping cart page](screenshots/cart-page.png) |
+### Shopping Cart
 
-| Login / Registration |
-|---|---|
-| ![Authentication page](screenshots/auth-page.png) |
+![Shopping cart page](screenshots/cart-page.png)
+
+### Login / Registration
+
+![Authentication page](screenshots/auth-page.png)
 
 ---
 
