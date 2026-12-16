@@ -28,7 +28,9 @@ The project is built with **React and Vite** on the frontend and **Java 17, Spri
 ### Customer Experience
 
 | Home Page |
+
 |---|---|
+
 | ![OneStore home page](screenshots/home-page.png) |
 
 | Product Listing |
