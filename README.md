@@ -217,7 +217,7 @@ onestore/
 │   ├── package.json
 │   └── vite.config.js
 │
-├── screenshots/                 # Add application screenshots here
+├── screenshots/
 ├── .gitignore
 └── README.md
 ```
