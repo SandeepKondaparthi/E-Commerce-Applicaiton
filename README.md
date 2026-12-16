@@ -1,4 +1,4 @@
-# OneStore - E-Commerce Application
+# OneStore - An E-Commerce Application
 
 OneStore is an e-commerce web application inspired by modern online shopping platforms. Customers can browse products, search the catalogue, manage a cart and wishlist, maintain delivery addresses and place and manage orders. Administrators have dedicated tools for managing products, categories, inventory and orders.
 
